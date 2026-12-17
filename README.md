@@ -77,10 +77,6 @@
 - **[Fullscreen DP AI](https://github.com/muneebrahmancmd/fullscreen-dp-ai)** — Free open source tool that sets a full 9:16 WhatsApp DP without cropping
 - **[Portfolio 2K26](https://github.com/muneebrahmancmd/muna-portfolio-2k26)** — [Live site](https://muna-portfolio-2k26.vercel.app), Vite portfolio that shows deployed projects in iframes
 
-## 💡 Fun Fact
-
-I enjoy solving hard problems, and I learn best by trying things myself first.
-
 ## ✍️ Random Dev Quote
 
 <div align="center">
