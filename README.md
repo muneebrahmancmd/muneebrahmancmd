@@ -15,6 +15,7 @@
 ## 📌 About Me
 
 - 🌍 Based in Pakistan, CS student
+- 🌐 Portfolio: https://muneeb-folio-226.vercel.app/
 - 📫 Reach me at: muneebrahman500@gmail.com
 
 ## 🛠️ Tech Stack
