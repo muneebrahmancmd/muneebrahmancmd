@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:003366,100:00A3FF&height=220&section=header&text=Muneeb%20Rehman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Developer%20%7C%20CS%20Student&descAlignY=58&descSize=18" alt="Header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:663300,100:FF7A00&height=220&section=header&text=Muneeb%20Rehman&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creative%20Developer%20%7C%20CS%20Student&descAlignY=58&descSize=18" alt="Header banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00A3FF&center=true&vCenter=true&random=false&width=560&lines=CS+Student+%7C+Creative+Developer;Building+Cinematic+Websites+%26+AI+Tools;JavaScript+%7C+React+%7C+Next.js+%7C+Tailwind" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF7A00&center=true&vCenter=true&random=false&width=560&lines=CS+Student+%7C+Creative+Developer;Building+Cinematic+Websites+%26+AI+Tools;JavaScript+%7C+React+%7C+Next.js+%7C+Tailwind" alt="Typing SVG" />
 
 </div>
 
@@ -46,7 +46,7 @@
 
 ## 🌐 Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00A3FF?style=flat-square&logo=vercel&logoColor=white)](https://muneeb-folio-226.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF7A00?style=flat-square&logo=vercel&logoColor=white)](https://muneeb-folio-226.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muneeb-soomro-887925333/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/he__muneeb/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@EmbervaleFilms)
@@ -57,9 +57,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=muneebrahmancmd&show_icons=true&title_color=00A3FF&text_color=FFFFFF&icon_color=00A3FF&bg_color=0D1117&border_color=161B22" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=muneebrahmancmd&show_icons=true&title_color=FF7A00&text_color=FFFFFF&icon_color=FF7A00&bg_color=0D1117&border_color=161B22" alt="GitHub stats" />
 
-<img src="https://v0-git-hub-streak-score-card-phi.vercel.app/api/card-with-avatar?username=muneebrahmancmd&theme=%7B%22backgroundColor%22%3A%22%230D1117%22%2C%22textColor%22%3A%22%23FFFFFF%22%2C%22accentColor%22%3A%22%2300A3FF%22%2C%22borderColor%22%3A%22%23161B22%22%2C%22waterColor%22%3A%22%2300A3FF%22%2C%22streakColor%22%3A%22%2300A3FF%22%7D&t=1" width="650" alt="GitHub Streak Card" />
+<img src="https://v0-git-hub-streak-score-card-phi.vercel.app/api/card-with-avatar?username=muneebrahmancmd&theme=%7B%22backgroundColor%22%3A%22%230D1117%22%2C%22textColor%22%3A%22%23FFFFFF%22%2C%22accentColor%22%3A%22%23FF7A00%22%2C%22borderColor%22%3A%22%23161B22%22%2C%22waterColor%22%3A%22%23FF7A00%22%2C%22streakColor%22%3A%22%23FF7A00%22%7D&t=1" width="650" alt="GitHub Streak Card" />
 
 </div>
 
@@ -82,6 +82,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A3FF,50:003366,100:0D1117&height=120&section=footer" alt="Footer banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF7A00,50:663300,100:0D1117&height=120&section=footer" alt="Footer banner" />
 
 </div>
