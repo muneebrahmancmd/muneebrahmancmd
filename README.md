@@ -49,7 +49,7 @@
 
 ## 🌐 Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00A3FF?style=flat-square&logo=vercel&logoColor=white)](https://muna-portfolio-2k26.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00A3FF?style=flat-square&logo=vercel&logoColor=white)](https://muneeb-folio-226.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muneeb-soomro-887925333/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/he__muneeb/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@EmbervaleFilms)
@@ -75,7 +75,7 @@
 ## 📂 Featured Projects
 
 - **[Fullscreen DP AI](https://github.com/muneebrahmancmd/fullscreen-dp-ai)** — Free open source tool that sets a full 9:16 WhatsApp DP without cropping
-- **[Portfolio 2K26](https://github.com/muneebrahmancmd/muna-portfolio-2k26)** — [Live site](https://muna-portfolio-2k26.vercel.app), Vite portfolio that shows deployed projects in iframes
+- **[Portfolio 2K26](https://github.com/muneebrahmancmd/muna-portfolio-2k26)** — [Live site](https://muneeb-folio-226.vercel.app), Vite portfolio that shows deployed projects in iframes
 
 ## ✍️ Random Dev Quote
 
