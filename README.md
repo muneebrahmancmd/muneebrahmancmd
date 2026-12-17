@@ -15,9 +15,6 @@
 ## 📌 About Me
 
 - 🌍 Based in Pakistan, CS student
-- 💻 I build portfolio websites and landing pages for small businesses
-- 🤖 I work on AI tools and open source projects
-- 🎯 Preparing for university entry tests while doing freelance website work
 - 📫 Reach me at: muneebrahman500@gmail.com
 
 ## 🛠️ Tech Stack
