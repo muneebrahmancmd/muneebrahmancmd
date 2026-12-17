@@ -3,6 +3,10 @@
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=17&pause=900&color=01411C&center=true&vCenter=true&width=650&height=60&duration=2800&lines=%3E+whoami%3A+front-end+developer;%3E+stack%3A+JavaScript%2C+React%2C+Next.js%2C+WebGL" alt="Terminal-style typing header" />
 </p>
 
+<p align="center">
+  <img alt="Profile views counter" src="https://count.getloli.com/get/@:muneebrahmancmd?theme=original-new" />
+</p>
+
 I build interactive websites. Most of my recent work is in JavaScript, with a focus on motion, WebGL, and interfaces you can try in the browser.
 
 ## Selected work
@@ -40,3 +44,9 @@ I build interactive websites. Most of my recent work is in JavaScript, with a fo
 ![Contribution snake for dark mode](./profile/contribution-snake-dark.svg#gh-dark-mode-only)
 
 ![Profile views](https://komarev.com/ghpvc/?username=muneebrahmancmd&style=flat&color=01411C)
+
+## Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&bg_color=0D1117&border_color=161B22&theme=dark" alt="Dev Quote" />
+</p>
