@@ -1,0 +1,33 @@
+name: Update contribution snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare profile assets
+        run: mkdir -p profile
+      - name: Generate green contribution snakes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: muneebrahmancmd
+          outputs: |
+            profile/contribution-snake.svg?palette=github-light&color_snake=01411C&color_dots=ebedf0,9be9a8,40c463,30a14e,216e39
+            profile/contribution-snake-dark.svg?palette=github-dark&color_snake=39D353&color_dots=0d1117,0e4429,006d32,26a641,39d353
+      - name: Commit generated images
+        run: |
+          git add profile/contribution-snake.svg profile/contribution-snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: update contribution snake"
+            git push
+          fi
