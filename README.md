@@ -14,11 +14,11 @@
 
 ## 📌 About Me
 
-- 🌍 Larkana, Pakistan se hun, CS student hun
-- 💻 Portfolio websites aur landing pages banata hun small businesses ke liye
-- 🤖 AI tools aur open source projects par kaam karta hun
-- 🎯 Entry test ki tayyari ke sath freelance website work bhi kar raha hun
-- 📫 Rabta: muneebrahman500@gmail.com
+- 🌍 Based in Pakistan, CS student
+- 💻 I build portfolio websites and landing pages for small businesses
+- 🤖 I work on AI tools and open source projects
+- 🎯 Preparing for university entry tests while doing freelance website work
+- 📫 Reach me at: muneebrahman500@gmail.com
 
 ## 🛠️ Tech Stack
 
@@ -38,7 +38,7 @@
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
 
-**Tools aur platforms**
+**Tools and Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -74,12 +74,12 @@
 
 ## 📂 Featured Projects
 
-- **[Fullscreen DP AI](https://github.com/muneebrahmancmd/fullscreen-dp-ai)** — WhatsApp DP bina crop kiye full 9:16 lagane wala free open source tool
-- **[Portfolio 2K26](https://github.com/muneebrahmancmd/muna-portfolio-2k26)** — [Live site](https://muna-portfolio-2k26.vercel.app), deployed projects iframes me dikhane wala Vite portfolio
+- **[Fullscreen DP AI](https://github.com/muneebrahmancmd/fullscreen-dp-ai)** — Free open source tool that sets a full 9:16 WhatsApp DP without cropping
+- **[Portfolio 2K26](https://github.com/muneebrahmancmd/muna-portfolio-2k26)** — [Live site](https://muna-portfolio-2k26.vercel.app), Vite portfolio that shows deployed projects in iframes
 
 ## 💡 Fun Fact
 
-Mujhe mushkil problems solve karna pasand hai, aur main har cheez ko pehle khud try karke seekhta hun.
+I enjoy solving hard problems, and I learn best by trying things myself first.
 
 ## ✍️ Random Dev Quote
 
